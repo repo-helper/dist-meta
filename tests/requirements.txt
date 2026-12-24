@@ -4,7 +4,7 @@ attrs>=22.2.0
 coincidence>=0.2.0
 colorama>=0.4.5
 consolekit>=1.2.3
-coverage>=5.1
+coverage<7.9,>=5.1
 coverage-pyver-pragma>=0.2.1
 deprecation-alias>=0.4.0
 first>=2.0.2
@@ -13,7 +13,7 @@ hpy==0.0.3; python_version >= "3.7" and implementation_name == "cpython" and pyt
 httpx>=0.22.0
 importlib-metadata>=3.6.0
 pypi-json>=0.2.1
-pytest>=6.0.0
+pytest<9.1,>=6.0.0
 pytest-cov>=2.8.1
 pytest-randomly>=3.7.0
 pytest-rerunfailures>=10.1
